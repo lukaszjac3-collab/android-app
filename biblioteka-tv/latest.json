@@ -1,11 +1,11 @@
 {
   "aplikacja": "biblioteka-tv",
-  "wersja": "1.1",
-  "kod": 1,
-  "plik": "biblioteka-tv-1.1.apk",
-  "url": "https://raw.githubusercontent.com/lukaszjac3-collab/android-app/main/biblioteka-tv/biblioteka-tv-1.1.apk",
-  "rozmiar": 620829,
-  "sha256": "6f916edd50da43d46d5f184436cca90c5dbbad4f3975236ddbf7bb167cc0a1d3",
+  "wersja": "1.2",
+  "kod": 2,
+  "plik": "biblioteka-tv-1.2.apk",
+  "url": "https://raw.githubusercontent.com/lukaszjac3-collab/android-app/main/biblioteka-tv/biblioteka-tv-1.2.apk",
+  "rozmiar": 622721,
+  "sha256": "486dec56b2eb904540b2c431b5b506a87dc09c2d0ad570dbc6d81b19685f8d6d",
   "data": "2026-12-26",
-  "opis": "Biblioteka TV: pierwsza wersja\n\nOtwiera na całym ekranie bibliotekę seriali i filmów spod podanego adresu, ze sterowaniem pilotem."
+  "opis": "Jedna aplikacja na telewizor i telefon\n\nNa telefonie widok dotykowy z obracaniem, pełnym ekranem i obsługą przycisku Wstecz. Na telewizorze bez zmian."
 }
